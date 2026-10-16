@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trung tâm hỗ trợ — ScreenMark · Support</title>
+<meta name="description" content="Trung tâm hỗ trợ của ứng dụng ScreenMark: liên hệ, hướng dẫn nhanh và câu hỏi thường gặp · Support center of the ScreenMark app.">
+<link rel="stylesheet" href="legal.css">
+<script>
+  // Dat lop truoc khi ve, de khong nhay mot nhip tieng Viet roi moi doi sang tieng Anh.
+  try {
+    var l = localStorage.getItem('lang');
+    if (!l) l = (navigator.language || '').toLowerCase().indexOf('vi') === 0 ? 'vi' : 'en';
+    if (l === 'en') document.documentElement.className = 'lang-en';
+  } catch (e) {}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="langbar">
+  <button type="button" data-set="vi">Tiếng Việt</button>
+  <button type="button" data-set="en">English</button>
+</div>
+
+<!-- ==================== TIẾNG VIỆT ==================== -->
+<div data-lang="vi">
+
+<p class="pagenav"><a href="privacy.html">Chính sách quyền riêng tư →</a></p>
+
+<header>
+  <h1>Trung tâm hỗ trợ</h1>
+  <p class="sub">ScreenMark</p>
+</header>
+
+<div class="lede">
+  <p><strong>ScreenMark che thông tin riêng tư trước khi bạn quay màn hình, để nó không bao giờ đi vào video.</strong> Ứng dụng còn đặt đánh dấu theo bước, rọi sáng và khung căn bố cục lên trên mọi ứng dụng. Đây không phải app quay màn hình: nó chạy cùng recorder có sẵn trong máy hoặc app recorder bạn thích. Không cần tài khoản.</p>
+</div>
+
+<div class="card">
+  <h2>Liên hệ</h2>
+  <p>Gửi email cho chúng tôi, tiếng Việt hay English đều được:</p>
+  <p><a class="btn" href="mailto:mctechnologies.global@gmail.com?subject=ScreenMark%20-%20h%E1%BB%97%20tr%E1%BB%A3">mctechnologies.global@gmail.com</a></p>
+  <p><strong>Để chúng tôi giúp nhanh hơn, hãy ghi:</strong></p>
+  <ul>
+    <li>Kiểu điện thoại và phiên bản Android.</li>
+    <li>Phiên bản ứng dụng (Cài đặt → Ứng dụng → ScreenMark → thông tin ứng dụng).</li>
+    <li>Ứng dụng quay màn hình bạn đang dùng.</li>
+    <li>Bạn đã làm gì ngay trước khi gặp sự cố.</li>
+  </ul>
+  <p>Đừng gửi ảnh chụp màn hình có thông tin riêng tư. Hãy mô tả sự cố trước, nếu cần ví dụ chúng tôi sẽ nói.</p>
+</div>
+
+<div class="toc">
+<ol>
+  <li><a href="#quick">Bắt đầu nhanh</a></li>
+  <li><a href="#features">Ứng dụng làm được gì</a></li>
+  <li><a href="#faq">Câu hỏi thường gặp</a></li>
+  <li><a href="#data">Dữ liệu và quyền riêng tư</a></li>
+  <li><a href="#developer">Nhà phát triển</a></li>
+</ol>
+</div>
+
+<h2 id="quick">1. Bắt đầu nhanh</h2>
+
+<ol class="steps">
+  <li>Mở ScreenMark và <strong>cấp quyền “Hiển thị trên ứng dụng khác”</strong> khi được hỏi. Đây là quyền cần để vẽ lên các ứng dụng khác.</li>
+  <li>Bật một lớp: <strong>Đánh dấu</strong>, <strong>Ô che</strong> hoặc <strong>Khung căn</strong>. Lớp xuất hiện trên màn hình, trên cả ứng dụng khác.</li>
+  <li>Kéo để đặt đúng chỗ. Kéo tay cầm ở góc ô che để chỉnh cỡ vừa số tài khoản, tên hay UID cần che.</li>
+  <li><strong>Khoá lại</strong> để thao tác chạm đi thẳng xuống ứng dụng bạn đang quay, rồi bắt đầu quay bằng recorder của bạn. Muốn dọn màn hình thì lắc máy, lắc lần nữa để đưa lại các lớp.</li>
+  <li>Tắt lớp phủ bất cứ lúc nào bằng nút <strong>Dừng</strong> trong thông báo.</li>
+</ol>
+
+<h2 id="features">2. Ứng dụng làm được gì</h2>
+
+<ul>
+  <li><strong>Ô che riêng tư.</strong> Miếng che đục đặt lên số tài khoản, tên, số dư hay UID trong game. Vì ô che đã ở đó trước khi bạn quay, pixel nhạy cảm không bao giờ đi vào file video.</li>
+  <li><strong>Đánh dấu theo bước.</strong> Hình có đánh số kèm chú thích, tối đa 12 cái cùng lúc, cùng mũi tên và ghim xoay được.</li>
+  <li><strong>Rọi sáng.</strong> Làm tối phần còn lại của màn hình và chừa một lỗ mép mềm quanh điểm đánh dấu.</li>
+  <li><strong>Khung căn bố cục.</strong> Khung cắt theo tỉ lệ bạn sắp đăng (16:9, 9:16, 1:1, 4:5, 4:3), lưới một phần ba, dấu tâm và lề an toàn cho phụ đề.</li>
+  <li><strong>Vùng dành sẵn.</strong> Viền sẵn chỗ sẽ ghép camera mặt, khung chat hay thông báo.</li>
+  <li><strong>Bối cảnh.</strong> Lưu cả bố cục và khôi phục bằng một chạm; xuất và nhập bối cảnh ra tệp.</li>
+  <li><strong>Lối tắt.</strong> Checklist trước khi quay, lắc máy để dọn, ô Quick Settings, chạy cả màn hình dọc lẫn ngang.</li>
+</ul>
+
+<h3>Miễn phí, quà 60 phút và Pro</h3>
+
+<p>Ô che riêng tư, đánh dấu theo bước và khung căn bố cục là miễn phí. Một số công cụ nâng cao (thêm bối cảnh, rọi sáng, thêm kiểu ô che, thêm tỉ lệ khung và vùng dành sẵn) có hai cách mở:</p>
+
+<ul>
+  <li><strong>Nhận quà:</strong> xem một quảng cáo ngắn để mở khoá toàn bộ công cụ nâng cao trong <strong>60 phút</strong>. Bạn chủ động chọn xem, không có gì bị ép giữa lúc đang quay.</li>
+  <li><strong>ScreenMark Pro:</strong> mở vĩnh viễn và không có quảng cáo. Có gói theo tháng, theo năm (có thể kèm dùng thử miễn phí) và mua một lần trọn đời.</li>
+</ul>
+
+<p>Trong vài lần dùng đầu tiên, mọi công cụ đều mở và không có quảng cáo.</p>
+
+<h2 id="faq">3. Câu hỏi thường gặp</h2>
+
+<details>
+<summary>Vì sao ScreenMark cần quyền “Hiển thị trên ứng dụng khác”?</summary>
+<div class="answer">
+<p>Vì đó là cách duy nhất để vẽ lên trên các ứng dụng khác. Quyền này chỉ cho phép vẽ; ScreenMark không đọc, không điều khiển và không sửa đổi ứng dụng nào. Bạn thu hồi quyền bất cứ lúc nào trong Cài đặt Android.</p>
+</div>
+</details>
+
+<details>
+<summary>ScreenMark có tự quay màn hình không?</summary>
+<div class="answer">
+<p>Không. Hãy dùng trình quay màn hình có sẵn trong máy hoặc app recorder bất kỳ; nó sẽ ghi lại cả các lớp của ScreenMark, vì chúng đang nằm trên màn hình.</p>
+</div>
+</details>
+
+<details>
+<summary>Các lớp không hiện trên một số màn hình (ví dụ Cài đặt hệ thống, ứng dụng ngân hàng).</summary>
+<div class="answer">
+<p>Android tự ẩn lớp phủ của ứng dụng bên thứ ba trên một số màn hình nhạy cảm như Cài đặt hệ thống, và một số ứng dụng cũng tự chặn lớp phủ để bảo vệ bạn. Đó là giới hạn của hệ thống, không phải lỗi của ScreenMark. Nếu bạn cần che thông tin ở những màn hình đó, hãy kiểm tra lại video sau khi quay.</p>
+</div>
+</details>
+
+<details>
+<summary>Ô che có chặn chạm không?</summary>
+<div class="answer">
+<p>Ô che đục hoàn toàn chặn chạm trong vùng của nó, để không có gì lộ ra bên dưới. Điểm đánh dấu và khung căn cho chạm xuyên qua. Khi bạn bật <strong>Khoá</strong>, các thao tác chạm đi thẳng xuống ứng dụng bạn đang quay.</p>
+</div>
+</details>
+
+<details>
+<summary>Lớp phủ biến mất sau một lúc, hoặc không còn sau khi bật lại điện thoại.</summary>
+<div class="answer">
+<p>Một số máy (nhất là Xiaomi, Oppo, Vivo, Huawei, Samsung) tiết kiệm pin bằng cách đóng ứng dụng nền. Hãy vào cài đặt pin của máy và đặt ScreenMark là <strong>Không hạn chế</strong>, hoặc cho phép chạy nền. Sau khi khởi động lại điện thoại, hãy mở lại ScreenMark và bật lại các lớp.</p>
+</div>
+</details>
+
+<details>
+<summary>Làm sao để nhận quà 60 phút?</summary>
+<div class="answer">
+<p>Chạm vào một công cụ đang khoá, hoặc thẻ quà dưới phần xem trước, rồi chọn <strong>Nhận quà</strong> và xem hết quảng cáo. Nếu quảng cáo không tải được, ứng dụng có thể tặng một lượt mở khoá có hạn mức mỗi ngày. Nếu bạn đóng quảng cáo trước khi nó kết thúc thì chưa nhận được quà.</p>
+</div>
+</details>
+
+<details>
+<summary>Làm sao để mua, khôi phục hoặc huỷ ScreenMark Pro?</summary>
+<div class="answer">
+<ul>
+  <li><strong>Mua:</strong> chạm nút <strong>Pro</strong> trên thanh trên cùng.</li>
+  <li><strong>Khôi phục:</strong> trong màn hình Pro, chọn <strong>Khôi phục giao dịch</strong>. Dùng đúng tài khoản Google đã mua.</li>
+  <li><strong>Huỷ đăng ký:</strong> Google Play → Thanh toán và gói đăng ký → Gói đăng ký → ScreenMark Pro.</li>
+  <li><strong>Hoàn tiền:</strong> do Google Play xử lý. Xem trang trợ giúp hoàn tiền của Google Play.</li>
+</ul>
+</div>
+</details>
+
+<details>
+<summary>Tôi đã mua nhưng Pro chưa hiện.</summary>
+<div class="answer">
+<p>Giao dịch có thể đang chờ thanh toán. Hãy chờ vài phút, mở lại ScreenMark, rồi chọn <strong>Khôi phục giao dịch</strong>. Nếu vẫn không được, gửi email cho chúng tôi kèm mã đơn hàng trong email biên nhận của Google Play (không gửi thông tin thẻ).</p>
+</div>
+</details>
+
+<details>
+<summary>Quảng cáo có hiện đè lên video của tôi không?</summary>
+<div class="answer">
+<p>Không. Quảng cáo chỉ nằm trong chính các màn hình của ScreenMark, không bao giờ trên ứng dụng khác, trong lớp phủ, thông báo hay lúc bạn đang vẽ. Mua Pro sẽ gỡ toàn bộ quảng cáo.</p>
+</div>
+</details>
+
+<details>
+<summary>Tôi ở châu Âu và muốn đổi lựa chọn đồng ý quảng cáo.</summary>
+<div class="answer">
+<p>Vào <strong>Cài đặt → Tuỳ chọn quyền riêng tư quảng cáo</strong> trong ứng dụng. Mục này chỉ hiện ở nơi luật yêu cầu hỏi đồng ý.</p>
+</div>
+</details>
+
+<h2 id="data">4. Dữ liệu và quyền riêng tư</h2>
+
+<p>Nội dung trên màn hình của bạn không bao giờ rời khỏi máy. Ứng dụng không có tài khoản. Quảng cáo (Google AdMob) và thanh toán (Google Play Billing) là hai dịch vụ của Google xử lý một số dữ liệu. Chi tiết đầy đủ ở <a href="privacy.html">Chính sách quyền riêng tư</a>.</p>
+
+<h2 id="developer">5. Nhà phát triển</h2>
+
+<p>ScreenMark do một cá nhân phát hành. Liên hệ: <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.global@gmail.com</a></p>
+
+</div>
+
+<!-- ==================== ENGLISH ==================== -->
+<div data-lang="en">
+
+<p class="pagenav"><a href="privacy.html">Privacy Policy →</a></p>
+
+<header>
+  <h1>Support center</h1>
+  <p class="sub">ScreenMark</p>
+</header>
+
+<div class="lede">
+  <p><strong>ScreenMark covers private information before you record, so it never enters the video.</strong> It also places step markers, spotlight and framing guides over any app. It is not a screen recorder: it works with the recorder built into your phone or any recorder app you prefer. No account needed.</p>
+</div>
+
+<div class="card">
+  <h2>Contact</h2>
+  <p>Email us, in English or Vietnamese:</p>
+  <p><a class="btn" href="mailto:mctechnologies.global@gmail.com?subject=ScreenMark%20-%20support">mctechnologies.global@gmail.com</a></p>
+  <p><strong>To help us help you faster, include:</strong></p>
+  <ul>
+    <li>Your phone model and Android version.</li>
+    <li>The app version (Settings → Apps → ScreenMark → app info).</li>
+    <li>The screen recorder you use.</li>
+    <li>What you did just before the problem.</li>
+  </ul>
+  <p>Please do not send screenshots that contain private information. Describe the problem first; if we need an example, we will say so.</p>
+</div>
+
+<div class="toc">
+<ol>
+  <li><a href="#quick-en">Quick start</a></li>
+  <li><a href="#features-en">What the app does</a></li>
+  <li><a href="#faq-en">Frequently asked questions</a></li>
+  <li><a href="#data-en">Data and privacy</a></li>
+  <li><a href="#developer-en">Developer</a></li>
+</ol>
+</div>
+
+<h2 id="quick-en">1. Quick start</h2>
+
+<ol class="steps">
+  <li>Open ScreenMark and <strong>grant the “Display over other apps” permission</strong> when asked. The app needs it to draw over other apps.</li>
+  <li>Switch on a layer: <strong>Markers</strong>, <strong>Covers</strong> or <strong>Framing guide</strong>. It appears on screen, over other apps too.</li>
+  <li>Drag it into place. Drag the corner grip on a cover to size it exactly over the account number, name or UID you want to hide.</li>
+  <li><strong>Lock</strong> the overlay so your taps pass straight through to the app you are recording, then start recording with your recorder. To clear the screen, shake the phone; shake again to bring the layers back.</li>
+  <li>Switch the overlay off any time with <strong>Stop</strong> in the notification.</li>
+</ol>
+
+<h2 id="features-en">2. What the app does</h2>
+
+<ul>
+  <li><strong>Privacy covers.</strong> Opaque patches over account numbers, names, balances or a game UID. Because the cover is there before you start, the sensitive pixels never enter the video file.</li>
+  <li><strong>Step markers.</strong> Numbered shapes with captions, up to 12 at once, plus rotatable arrows and pins.</li>
+  <li><strong>Spotlight.</strong> Dims the rest of the screen and keeps a soft-edged hole around a marker.</li>
+  <li><strong>Framing guide.</strong> A crop frame for the ratio you publish to (16:9, 9:16, 1:1, 4:5, 4:3), a rule-of-thirds grid, a centre cross and a caption-safe inset.</li>
+  <li><strong>Reserved areas.</strong> Outline where a facecam, chat box or alert will be added later.</li>
+  <li><strong>Scenes.</strong> Save a whole arrangement and restore it in one tap; export and import scenes as a file.</li>
+  <li><strong>Shortcuts.</strong> Before-you-record checklist, shake to clear, a Quick Settings tile, portrait and landscape.</li>
+</ul>
+
+<h3>Free, the 60-minute gift, and Pro</h3>
+
+<p>Privacy covers, step markers and the framing guide are free. A few advanced tools (extra scenes, spotlight, more cover styles, extra frame ratios and reserved areas) unlock in two ways:</p>
+
+<ul>
+  <li><strong>Claim the gift:</strong> watch one short ad to unlock every advanced tool for <strong>60 minutes</strong>. You choose to watch; nothing is forced on you while you record.</li>
+  <li><strong>ScreenMark Pro:</strong> unlocked for good, with no ads. There is a monthly plan, a yearly plan (which may include a free trial) and a one-time lifetime purchase.</li>
+</ul>
+
+<p>During your first few uses, every tool is unlocked and there are no ads.</p>
+
+<h2 id="faq-en">3. Frequently asked questions</h2>
+
+<details>
+<summary>Why does ScreenMark need “Display over other apps”?</summary>
+<div class="answer">
+<p>Because that is the only way to draw on top of other apps. The permission only allows drawing; ScreenMark does not read, control or modify any app. You can revoke it any time in Android Settings.</p>
+</div>
+</details>
+
+<details>
+<summary>Does ScreenMark record the screen?</summary>
+<div class="answer">
+<p>No. Use the screen recorder built into your phone or any recorder app; it records ScreenMark's layers too, because they are on the screen.</p>
+</div>
+</details>
+
+<details>
+<summary>The layers do not show on some screens (for example system Settings, banking apps).</summary>
+<div class="answer">
+<p>Android hides third-party overlays on some sensitive screens such as system Settings, and some apps block overlays themselves to protect you. That is a system limit, not a ScreenMark fault. If you need to hide information on those screens, check the video after recording.</p>
+</div>
+</details>
+
+<details>
+<summary>Do covers block touches?</summary>
+<div class="answer">
+<p>A fully opaque cover blocks touches inside its own area, so nothing can show through it. Markers and the framing guide let touches pass through. When you turn on <strong>Lock</strong>, your taps go straight to the app you are recording.</p>
+</div>
+</details>
+
+<details>
+<summary>The overlay disappears after a while, or is gone after I restart the phone.</summary>
+<div class="answer">
+<p>Some phones (especially Xiaomi, Oppo, Vivo, Huawei, Samsung) save battery by closing background apps. Open the phone's battery settings and set ScreenMark to <strong>Unrestricted</strong>, or allow it to run in the background. After a restart, open ScreenMark and switch the layers on again.</p>
+</div>
+</details>
+
+<details>
+<summary>How do I get the 60-minute gift?</summary>
+<div class="answer">
+<p>Tap a locked tool, or the gift card under the preview, then choose <strong>Claim gift</strong> and watch the ad to the end. If an ad cannot load, the app may give a limited number of free unlocks per day. If you close the ad before it finishes, you do not get the gift.</p>
+</div>
+</details>
+
+<details>
+<summary>How do I buy, restore or cancel ScreenMark Pro?</summary>
+<div class="answer">
+<ul>
+  <li><strong>Buy:</strong> tap the <strong>Pro</strong> button in the top bar.</li>
+  <li><strong>Restore:</strong> on the Pro screen, choose <strong>Restore purchases</strong>. Use the same Google account you bought with.</li>
+  <li><strong>Cancel a subscription:</strong> Google Play → Payments &amp; subscriptions → Subscriptions → ScreenMark Pro.</li>
+  <li><strong>Refunds:</strong> handled by Google Play. See Google Play's refund help page.</li>
+</ul>
+</div>
+</details>
+
+<details>
+<summary>I bought Pro but it does not show.</summary>
+<div class="answer">
+<p>The purchase may be pending. Wait a few minutes, reopen ScreenMark, then choose <strong>Restore purchases</strong>. If it still does not work, email us with the order number from your Google Play receipt (do not send card details).</p>
+</div>
+</details>
+
+<details>
+<summary>Do ads appear over my video?</summary>
+<div class="answer">
+<p>No. Ads appear only inside ScreenMark's own screens, never over other apps, in the overlay, in the notification, or while you are drawing. Buying Pro removes all ads.</p>
+</div>
+</details>
+
+<details>
+<summary>I am in Europe and want to change my ad consent choice.</summary>
+<div class="answer">
+<p>Go to <strong>Settings → Ad privacy options</strong> in the app. This item only appears where the law requires a consent question.</p>
+</div>
+</details>
+
+<h2 id="data-en">4. Data and privacy</h2>
+
+<p>What is on your screen never leaves your device. The app has no account. Ads (Google AdMob) and payments (Google Play Billing) are two Google services that handle some data. Full details in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+<h2 id="developer-en">5. Developer</h2>
+
+<p>ScreenMark is published by an individual. Contact: <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.global@gmail.com</a></p>
+
+</div>
+
+<footer>
+  <p>ScreenMark · <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.global@gmail.com</a></p>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var btns = document.querySelectorAll('.langbar button');
+  function apply(lang) {
+    root.className = lang === 'en' ? 'lang-en' : '';
+    root.lang = lang;
+    btns.forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.set === lang ? 'true' : 'false');
+    });
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.dataset.set); });
+  });
+  apply(root.className === 'lang-en' ? 'en' : 'vi');
+})();
+</script>
+
+</body>
+</html>
