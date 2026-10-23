@@ -30,12 +30,12 @@
 
 <header>
   <h1>Chính sách quyền riêng tư</h1>
-  <p class="sub">ScreenMark · gói <code>com.mctech.screenmark</code> · Cập nhật lần cuối: 16/10/2026</p>
+  <p class="sub">ScreenMark · gói <code>com.mctech.screenmark</code> · Cập nhật lần cuối: 23/10/2026</p>
 </header>
 
 <div class="lede">
-  <p><strong>Nội dung trên màn hình của bạn không bao giờ rời khỏi máy.</strong> ScreenMark chỉ vẽ lên trên các ứng dụng khác; ứng dụng không đọc, không chụp, không lưu và không gửi nội dung của ứng dụng khác. Ứng dụng không có tài khoản, và chúng tôi không có máy chủ nào nhận dữ liệu của bạn.</p>
-  <p>Hai dịch vụ của Google xử lý một số dữ liệu: <strong>quảng cáo (Google AdMob)</strong> và <strong>thanh toán gói Pro (Google Play Billing)</strong>. Mục 4 và 5 nói rõ từng thứ, ai nhận, và nhận gì.</p>
+  <p><strong>Nội dung trên màn hình của bạn không bao giờ rời khỏi máy.</strong> ScreenMark chỉ vẽ lên trên các ứng dụng khác; ứng dụng không đọc, không chụp, không lưu và không gửi nội dung của ứng dụng khác. Ứng dụng không có tài khoản, và chúng tôi không có máy chủ riêng.</p>
+  <p>Ba dịch vụ của Google xử lý một số dữ liệu: <strong>quảng cáo (Google AdMob)</strong>, <strong>thanh toán gói Pro (Google Play Billing)</strong> và <strong>báo lỗi cùng sự kiện sử dụng ẩn danh (Google Firebase)</strong>. Mục 4, 5 và 7 nói rõ từng thứ, ai nhận, và nhận gì.</p>
 </div>
 
 <p><strong>Bên chịu trách nhiệm dữ liệu:</strong> cá nhân phát hành ứng dụng ScreenMark.
@@ -49,7 +49,7 @@ Liên hệ: <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.glob
   <li><a href="#ads">Quảng cáo (Google AdMob)</a></li>
   <li><a href="#purchases">Giao dịch mua (Google Play Billing)</a></li>
   <li><a href="#backup">Sao lưu thiết bị</a></li>
-  <li><a href="#analytics">Phân tích và báo lỗi</a></li>
+  <li><a href="#analytics">Phân tích và báo lỗi (Firebase)</a></li>
   <li><a href="#children">Trẻ em</a></li>
   <li><a href="#retention">Lưu giữ và xoá dữ liệu</a></li>
   <li><a href="#changes">Thay đổi chính sách</a></li>
@@ -151,9 +151,32 @@ Liên hệ: <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.glob
 
 <p>Tính năng sao lưu tự động của Android (sao lưu Google và chuyển dữ liệu giữa các máy) có thể sao chép tệp cài đặt của ứng dụng, gồm cả bối cảnh, chú thích và thông tin miễn phí/Pro nêu ở mục 2, lên tài khoản Google hoặc sang máy mới. Đây là tính năng của hệ thống do cài đặt máy bạn quyết định; ScreenMark không thực hiện và không có dữ liệu nào đến nhà phát triển. Tắt tại Cài đặt Android → Google → Sao lưu.</p>
 
-<h2 id="analytics">7. Phân tích và báo lỗi</h2>
+<h2 id="analytics">7. Phân tích và báo lỗi (Google Firebase)</h2>
 
-<p>ScreenMark không có dịch vụ phân tích hay báo cáo lỗi riêng. SDK bên thứ ba duy nhất gửi dữ liệu ra khỏi máy là Google AdMob (cùng thư viện đồng ý của Google) và Google Play Billing.</p>
+<p>ScreenMark dùng <strong>Google Firebase</strong> (Crashlytics và Analytics), do Google LLC / Google Ireland Limited cung cấp, để phát hiện lỗi sập và biết những phần nào của ứng dụng được dùng. Firebase làm việc cho chúng tôi với vai trò nhà cung cấp dịch vụ.</p>
+
+<ul>
+  <li><strong>Báo cáo lỗi</strong> — khi ứng dụng sập: báo cáo lỗi kỹ thuật (stack trace), kiểu máy và phiên bản hệ điều hành, phiên bản ứng dụng, và một mã cài đặt ngẫu nhiên.</li>
+  <li><strong>Sự kiện sử dụng</strong> — vài sự kiện cố định, không chứa chữ nào do bạn nhập: hộp thoại mở khoá đã hiện, nút nhận quà được chạm, mở khoá bằng quà thành công, bị huỷ hoặc không khả dụng, màn hình Pro được mở, và kết quả giao dịch (ví dụ "đã mua" hoặc "đã huỷ"). Firebase Analytics cũng ghi các sự kiện chuẩn của nó (như mở lần đầu và bắt đầu phiên) cùng mã ngẫu nhiên của bản cài, thông tin thiết bị và ứng dụng, mã định danh quảng cáo nếu bạn chưa tắt, và vị trí gần đúng suy ra từ địa chỉ IP.</li>
+</ul>
+
+<p><strong>Không bao giờ thu thập:</strong> nội dung trên màn hình, các điểm đánh dấu, ô che, chú thích hay tên bối cảnh bạn tạo, hay bất kỳ tệp nào.</p>
+
+<div class="scroll">
+<table style="min-width:680px">
+<thead><tr><th>Bên nhận</th><th>Khi nào</th><th>Họ nhận gì</th><th>Thông tin của họ</th></tr></thead>
+<tbody>
+<tr>
+  <td>Google Firebase (Crashlytics, Analytics)</td>
+  <td>Sau bước đồng ý; từ lần mở app đầu tiên ở nơi luật không yêu cầu hỏi</td>
+  <td>Báo cáo lỗi, các sự kiện nêu trên, mã ngẫu nhiên của bản cài, thông tin thiết bị và ứng dụng, mã định danh quảng cáo, vị trí gần đúng từ IP</td>
+  <td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Việc thu thập chỉ bắt đầu sau bước đồng ý. Tại Khu vực Kinh tế châu Âu, Vương quốc Anh và Thuỵ Sĩ, đó là sau khi bạn cho phép trong biểu mẫu đồng ý của Google, mở lại được tại <strong>Cài đặt → Tuỳ chọn quyền riêng tư quảng cáo</strong>. Ở nơi khác, việc thu thập bắt đầu từ lần mở app đầu tiên. Bạn cũng có thể đặt lại mã định danh quảng cáo trong Cài đặt Android, hoặc gỡ ứng dụng.</p>
 
 <h2 id="children">8. Trẻ em</h2>
 
@@ -164,10 +187,10 @@ Liên hệ: <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.glob
 <ul>
   <li><strong>Trên máy bạn:</strong> cho tới khi bạn xoá mục đó, xoá dữ liệu ứng dụng, hoặc gỡ ứng dụng.</li>
   <li><strong>Tại Google</strong> (quảng cáo, giao dịch): theo chính sách của Google và các tuỳ chọn trong Tài khoản Google của bạn.</li>
-  <li><strong>Với chúng tôi:</strong> không có gì, ngoài các email bạn gửi cho chúng tôi; chúng tôi giữ chúng tới khi yêu cầu của bạn được giải quyết.</li>
+  <li><strong>Với chúng tôi:</strong> báo cáo lỗi và sự kiện sử dụng ẩn danh trong bảng điều khiển Firebase (không gắn với tên hay tài khoản của bạn), cùng các email bạn gửi cho chúng tôi; email được giữ tới khi yêu cầu của bạn được giải quyết.</li>
 </ul>
 
-<p>Chúng tôi không giữ dữ liệu nào của bạn nên không có gì để chúng tôi xoá. Nếu bạn ở nơi luật cho bạn quyền truy cập, sửa hay xoá dữ liệu, hãy gửi email cho chúng tôi và chúng tôi sẽ trả lời trong 30 ngày; với dữ liệu do Google giữ, hãy dùng công cụ của Google ở mục 4.</p>
+<p>Chúng tôi không giữ dữ liệu nào của bạn trên máy chủ riêng, và dữ liệu Firebase không gắn với danh tính của bạn nên không có gì chúng tôi tra ra để xoá riêng cho bạn. Nếu bạn ở nơi luật cho bạn quyền truy cập, sửa hay xoá dữ liệu, hãy gửi email cho chúng tôi và chúng tôi sẽ trả lời trong 30 ngày; với dữ liệu do Google giữ, hãy dùng công cụ của Google ở mục 4.</p>
 
 <h2 id="changes">10. Thay đổi chính sách</h2>
 
@@ -189,12 +212,12 @@ Liên hệ: <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.glob
 
 <header>
   <h1>Privacy Policy</h1>
-  <p class="sub">ScreenMark · package <code>com.mctech.screenmark</code> · Last updated: 2026-10-16</p>
+  <p class="sub">ScreenMark · package <code>com.mctech.screenmark</code> · Last updated: 2026-10-23</p>
 </header>
 
 <div class="lede">
-  <p><strong>What is on your screen never leaves your device.</strong> ScreenMark only paints on top of other apps; it does not read, capture, store or send the content of other apps. There is no account, and we run no server that receives your data.</p>
-  <p>Two Google services handle some data: <strong>ads (Google AdMob)</strong> and <strong>payment for the Pro upgrade (Google Play Billing)</strong>. Sections 4 and 5 list each one, who receives it, and what they receive.</p>
+  <p><strong>What is on your screen never leaves your device.</strong> ScreenMark only paints on top of other apps; it does not read, capture, store or send the content of other apps. There is no account, and we run no server of our own.</p>
+  <p>Three Google services handle some data: <strong>ads (Google AdMob)</strong>, <strong>payment for the Pro upgrade (Google Play Billing)</strong> and <strong>crash reports and anonymous usage events (Google Firebase)</strong>. Sections 4, 5 and 7 list each one, who receives it, and what they receive.</p>
 </div>
 
 <p><strong>Data controller:</strong> the individual publisher of the ScreenMark app.
@@ -208,7 +231,7 @@ Contact: <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.global@
   <li><a href="#ads-en">Ads (Google AdMob)</a></li>
   <li><a href="#purchases-en">Purchases (Google Play Billing)</a></li>
   <li><a href="#backup-en">Device backup</a></li>
-  <li><a href="#analytics-en">Analytics and crash reporting</a></li>
+  <li><a href="#analytics-en">Analytics and crash reporting (Firebase)</a></li>
   <li><a href="#children-en">Children</a></li>
   <li><a href="#retention-en">Retention and deletion</a></li>
   <li><a href="#changes-en">Changes to this policy</a></li>
@@ -310,9 +333,32 @@ Contact: <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.global@
 
 <p>Android's automatic backup (Google backup and device-to-device transfer) may copy the app's settings file, including your scenes, captions and the free/Pro information in section 2, to your Google account or a new device. This is a system feature controlled in your device's settings; it is not performed by ScreenMark and no data goes to the developer. Turn it off in Android Settings → Google → Backup.</p>
 
-<h2 id="analytics-en">7. Analytics and crash reporting</h2>
+<h2 id="analytics-en">7. Analytics and crash reporting (Google Firebase)</h2>
 
-<p>ScreenMark has no analytics or crash-reporting service of its own. The only third-party SDKs that send data off the device are Google AdMob (with Google's consent library) and Google Play Billing.</p>
+<p>ScreenMark uses <strong>Google Firebase</strong> (Crashlytics and Analytics), provided by Google LLC / Google Ireland Limited, to find crashes and to see which parts of the app are used. Firebase works for us as a service provider.</p>
+
+<ul>
+  <li><strong>Crash reports</strong> — when the app crashes: the technical error report (stack trace), device model and operating-system version, app version, and a random installation ID.</li>
+  <li><strong>Usage events</strong> — a few fixed events that contain no text from you: the unlock dialog was shown, the gift button was tapped, a gift unlock succeeded, was cancelled or was unavailable, the Pro screen was opened, and the result of a purchase (for example "purchased" or "cancelled"). Firebase Analytics also records its standard events (such as first open and session start) with a random app-instance ID, device and app information, the advertising ID where you have not turned it off, and the approximate location derived from your IP address.</li>
+</ul>
+
+<p><strong>Never collected:</strong> what is on your screen, the markers, covers, captions or scene names you create, or any file.</p>
+
+<div class="scroll">
+<table style="min-width:680px">
+<thead><tr><th>Recipient</th><th>When</th><th>What they receive</th><th>Their information</th></tr></thead>
+<tbody>
+<tr>
+  <td>Google Firebase (Crashlytics, Analytics)</td>
+  <td>After the consent step; from the first launch where the law does not require asking</td>
+  <td>Crash reports, the events above, a random installation ID, device and app information, advertising ID, approximate location from IP</td>
+  <td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Collection starts only after the consent step. In the European Economic Area, the United Kingdom and Switzerland that means after you allow it in Google's consent form, which you can reopen under <strong>Settings → Ad privacy options</strong>. Elsewhere it starts from the first launch. You can also reset the advertising ID in Android Settings, or uninstall the app.</p>
 
 <h2 id="children-en">8. Children</h2>
 
@@ -323,10 +369,10 @@ Contact: <a href="mailto:mctechnologies.global@gmail.com">mctechnologies.global@
 <ul>
   <li><strong>On your device:</strong> until you delete the item, clear the app's data, or uninstall the app.</li>
   <li><strong>At Google</strong> (ads, purchases): under Google's own policies and the controls in your Google Account.</li>
-  <li><strong>With us:</strong> nothing, other than the emails you send us; we keep them until your request is resolved.</li>
+  <li><strong>With us:</strong> crash reports and anonymous usage events in the Firebase console (not linked to your name or account), and the emails you send us; we keep emails until your request is resolved.</li>
 </ul>
 
-<p>We hold none of your data, so there is nothing for us to delete. If you live where the law gives you rights to access, correct or delete data, email us and we answer within 30 days; for data held by Google, use Google's tools in section 4.</p>
+<p>We hold none of your data on a server of our own, and the Firebase data is not linked to your identity, so there is nothing we can look up to delete for you. If you live where the law gives you rights to access, correct or delete data, email us and we answer within 30 days; for data held by Google, use Google's tools in section 4.</p>
 
 <h2 id="changes-en">10. Changes to this policy</h2>
 
